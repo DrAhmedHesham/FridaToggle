@@ -19,7 +19,6 @@ There are no settings. Install it, add **Frida Server** in Control Center, and t
 
 - One tap to start or stop frida-server
 - Orange when it's running, grey when it's stopped
-- Small banner at the top of the screen telling you it's on or off
 - Stays off across reboots (sets `Disabled` in frida's launch daemon plist)
 - Keeps itself in sync if you start or stop frida from the terminal
 - Doesn't touch frida's listen address, it always stays on `127.0.0.1:27042`
@@ -34,7 +33,7 @@ There are no settings. Install it, add **Frida Server** in Control Center, and t
 
 1. Grab the `.deb` from [Releases](../../releases/latest) and open it in Sileo, Zebra or Filza. Or over SSH:
    ```sh
-   dpkg -i com.drahmedhesham.fridatoggle_1.1.0_iphoneos-arm64.deb
+   dpkg -i com.drahmedhesham.fridatoggle_1.1.1_iphoneos-arm64.deb
    ```
 2. Respring.
 3. Go to **Settings > Control Center** and add **Frida Server**.
