@@ -1,0 +1,4 @@
+#!/var/jb/bin/sh
+chown root:wheel /var/jb/usr/libexec/fridactl
+chmod 4755 /var/jb/usr/libexec/fridactl
+exit 0

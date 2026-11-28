@@ -1,0 +1,9 @@
+Package: com.drahmedhesham.fridatoggle
+Name: FridaToggle
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: Control Center toggle that starts and stops frida-server, keeps it off at boot, and shows an on/off banner. No settings: just add "Frida Server" in Settings > Control Center.
+Maintainer: DrAhmedHesham
+Author: DrAhmedHesham
+Section: Addons (CCSupport)
+Depends: firmware (>= 15.0), com.opa334.ccsupport, re.frida.server
